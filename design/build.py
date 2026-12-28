@@ -30,6 +30,7 @@ ICONS = {  # 24 x 24, drawn as lines
     "shield": "M12 3l7.500 2.800v5.700c0 4.500-3 7.800-7.500 9.500-4.500-1.700-7.500-5-7.500-9.500V5.800zM8.800 12l2.300 2.300 4.200-4.500",
     "database": "M4.500 6c0-1.700 3.400-3 7.500-3s7.500 1.300 7.500 3-3.400 3-7.500 3-7.500-1.300-7.500-3zM4.500 6v12c0 1.700 3.400 3 7.500 3s7.500-1.300 7.500-3V6M4.500 12c0 1.700 3.400 3 7.500 3s7.500-1.300 7.500-3",
     "code": "M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15",
+    "person": "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.6-4 3.600-6 7.500-6s6.900 2 7.500 6",
     "mail": "M3.500 6.500h17v12h-17zM3.500 7l8.500 6.500L20.500 7",
 }
 
@@ -646,7 +647,8 @@ def main():
         old.unlink()
     out = {"hero": hero_wide(), "hero-narrow": hero_narrow(), "toolkit": toolkit(), "toolkit-narrow": toolkit(True),
            "training": training(), "training-narrow": training(True),
-           "button-projects": pill("See the projects", True, "flow"), "button-email": pill("Email me", False, "mail")}
+           "button-projects": pill("See the projects", True, "flow"), "button-email": pill("Email me", False, "mail"),
+           "button-linkedin": pill("LinkedIn", False, "person")}
     for i, key in enumerate(DATA["projects"]):
         out[key] = card_wide(key, flip=i % 2 == 1)
         out[f"{key}-narrow"] = card_narrow(key)

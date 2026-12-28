@@ -6,9 +6,11 @@
 </p>
 
 <p align="center">
-<a href="#projects"><img src="assets/button-projects.svg" height="50" alt="See the projects"></a>
+<a href="#projects"><img src="assets/button-projects.svg" height="44" alt="See the projects"></a>
 &nbsp;
-<a href="mailto:abdelrhmanaqeel@gmail.com"><img src="assets/button-email.svg" height="50" alt="Email me"></a>
+<a href="mailto:abdelrhmanaqeel@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email me"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/abdelrhman-aqeel-684759369"><img src="assets/button-linkedin.svg" height="44" alt="My LinkedIn profile"></a>
 </p>
 
 I'm a Software Engineering graduate of Applied Science Private University. In 2026 I trained at Edgo, where I worked with Power Automate, SharePoint and AI Builder. I also build web and AI projects in university and competition teams, and worked on a school portal for TechVancer.
