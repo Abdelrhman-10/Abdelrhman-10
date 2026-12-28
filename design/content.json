@@ -1,0 +1,203 @@
+{
+  "name": [
+    "Abdelrhman",
+    "Aqeel"
+  ],
+  "role": "Software Engineering",
+  "place": "Amman, Jordan",
+  "statement": "I turn business problems into automated workflows and working software.",
+  "run": [
+    [
+      "clipboard",
+      "Understand the problem",
+      "Requirements, SRS, SDD"
+    ],
+    [
+      "flow",
+      "Automate the process",
+      "Power Automate, SharePoint, n8n"
+    ],
+    [
+      "spark",
+      "Add AI where it helps",
+      "AI Builder, document processing"
+    ],
+    [
+      "window",
+      "Build the application",
+      "React.js, Next.js, Supabase"
+    ],
+    [
+      "shield",
+      "Keep it trustworthy",
+      "Face verification, image checks"
+    ]
+  ],
+  "projects": {
+    "power-platform": {
+      "title": "Microsoft Power Platform",
+      "note": "Nine automation and AI projects from my training at Edgo",
+      "action": "Open the repository",
+      "items": [
+        [
+          "Invoice Processing",
+          "built"
+        ],
+        [
+          "Supplier Contracts",
+          "prototype"
+        ],
+        [
+          "Team Task Hub",
+          "proposed"
+        ],
+        [
+          "IT Help Desk Routing",
+          "proposed"
+        ],
+        [
+          "Email Signatures",
+          "proposed"
+        ],
+        [
+          "Meeting Minutes",
+          "proposed"
+        ],
+        [
+          "Resume Screening",
+          "proposed"
+        ],
+        [
+          "Email Priority",
+          "proposed"
+        ],
+        [
+          "Equipment Damage",
+          "model"
+        ]
+      ],
+      "states": {
+        "built": "Implemented",
+        "prototype": "Prototype",
+        "model": "Model experiment",
+        "proposed": "Proposed design"
+      }
+    },
+    "vigilantface": {
+      "title": "VigilantFace",
+      "note": "Graduation project, in progress",
+      "summary": "A facial verification system that combines facial recognition with AI-based detection of manipulated facial images."
+    },
+    "school-portal": {
+      "title": "School Portal System",
+      "note": "Team project for TechVancer, September 2025 to May 2026",
+      "summary": "A school management portal with n8n workflows for grade processing and task management. I worked on the Supabase backend integration and the automation.",
+      "action": "Open the LinkedIn post"
+    },
+    "grade-predictor": {
+      "title": "AI Grade Predictor",
+      "note": "Competition project, built in a team",
+      "summary": "Predicts students' academic performance from the information available and turns it into insights."
+    },
+    "mostasharek": {
+      "title": "Mostasharek Platform",
+      "note": "University team project, requirements and documentation",
+      "summary": "A consultation booking concept. I gathered the requirements and prepared the SRS, SDD, diagrams and traceability matrix (RTM)."
+    }
+  },
+  "toolkit": [
+    [
+      "flow",
+      "Automation",
+      [
+        "Power Automate",
+        "SharePoint",
+        "Power Apps",
+        "n8n"
+      ]
+    ],
+    [
+      "spark",
+      "Applied AI",
+      [
+        "AI Builder",
+        "Custom models",
+        "Document processing"
+      ]
+    ],
+    [
+      "window",
+      "Web and mobile",
+      [
+        "React.js",
+        "Next.js",
+        "Flutter",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ]
+    ],
+    [
+      "database",
+      "Data",
+      [
+        "SQL",
+        "PostgreSQL",
+        "Supabase"
+      ]
+    ],
+    [
+      "code",
+      "Programming",
+      [
+        "Java",
+        "JavaFX",
+        "Python (basic)"
+      ]
+    ],
+    [
+      "clipboard",
+      "System design",
+      [
+        "SRS and SDD",
+        "RTM",
+        "Feasibility",
+        "UI design"
+      ]
+    ]
+  ],
+  "training": [
+    [
+      "July to September 2026",
+      "Software Engineering Trainee, Edgo",
+      "Power Automate, SharePoint, Power Apps exposure, prebuilt and custom AI Builder models"
+    ],
+    [
+      "Degree",
+      "Bachelor's in Software Engineering",
+      "Applied Science Private University (ASU)"
+    ],
+    [
+      "Certificate",
+      "Introduction to Front-End Development",
+      "Meta, on Coursera"
+    ]
+  ],
+  "results": [
+    [
+      "2nd",
+      "UI/UX Competition",
+      "Silver medal"
+    ],
+    [
+      "9th",
+      "Jordanian Programming",
+      "Contest (JPC 7)"
+    ],
+    [
+      "11th",
+      "Qafza Automation",
+      "Competition"
+    ]
+  ]
+}
