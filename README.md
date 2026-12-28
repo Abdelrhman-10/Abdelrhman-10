@@ -8,7 +8,7 @@
 <p align="center">
 <a href="#projects"><img src="assets/button-projects.svg" height="44" alt="See the projects"></a>
 &nbsp;
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdelrhmanaqeel@gmail.com&amp;su=Hello%20from%20your%20GitHub%20profile"><img src="assets/button-email.svg" height="44" alt="Email me"></a>
+<a href="https://accounts.google.com/ServiceLogin?service=mail&amp;continue=https%3A%2F%2Fmail.google.com%2Fmail%2F%3Fview%3Dcm%26fs%3D1%26to%3Dabdelrhmanaqeel%40gmail.com%26su%3DHello%2520from%2520your%2520GitHub%2520profile"><img src="assets/button-email.svg" height="44" alt="Email me"></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/abdelrhman-aqeel-684759369"><img src="assets/button-linkedin.svg" height="44" alt="My LinkedIn profile"></a>
 </p>
